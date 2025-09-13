@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recetas 
+  </title>
+  <meta name="description" content="Colección bonita y responsive de recetas, construida solo con HTML y CSS (sin JavaScript)." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="nav wrap" aria-label="Principal">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span>Recetas Caseras</span>
+      </div>
+      <div class="menu">
+        <a href="#recetas">Recetas</a>
+        <a href="#rapidas"></a>
+        <a href="#veggie"></a>
+        <a href="#postres"></a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero wrap">
+    <div class="card">
+      <span class="pill" aria-label="Etiqueta de presentación">🍳 Colección</span>
+      <h1>Tu sitio de <span class="highlight">recetas</span>
+      <p class="lead">RECETAS RAPIDAS,EFICAZES Y ACCESIBLES</p>
+      <div class="badges">
+        <span class="pill">⚡ Rápido</span>
+        <span class="pill">📱 Eficazes</span>
+        <span class="pill">🧭 Accesible</span>
+      </div>
+    </div>
+    <div class="card" aria-hidden="true">
+      <div class="illustration"></div>
+      <div class="small-cards">
+        <div class="small"></div>
+        <div class="small"></div>
+      </div>
+    </div>
+  </section>
+
+  <main id="recetas" class="section wrap" aria-label="Listado de recetas">
+    <h2>Recetas destacadas</h2>
+    <div class="grid">
+      <article class="card recipe" aria-labelledby="t1">
+        <div class="thumb"><span><img src="imagenes/pancakes.jpg" alt=""></span></div>
+        <div class="body">
+          <h3 class="title" id="t1">PANCAKES DE AVENA</h3>
+          <p class="meta">⏱️ 2-3min <span class="dot"></span> 👥 4 porciones</p>
+          <div class="tags"><span class="tag gf">Sin gluten</span></div>
+          <div class="actions">
+            <a class="btn" href="#receta-arepas" aria-label="Ver receta Arepas de Queso">Ver receta</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card recipe" aria-labelledby="t2">
+        <div class="thumb"><span><img src="imagenes/pan.jpg" alt=""></span></div>
+        <div class="body">
+          <h3 class="title" id="t2">PAN SIN GLUTEN</h3>
+          <p class="meta">⏱️ 30 min <span class="dot"></span> 👥 6 porciones</p>
+          <div class="tags"><span class="tag">Sin gluten</span></div>
+          <div class="actions">
+            <a class="btn" href="#receta-pesto">Ver receta</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card recipe" aria-labelledby="t3">
+        <div class="thumb"><span><img src="imagenes/brownie.jpg"></span></div>
+        <div class="body">
+          <h3 class="title" id="t3">BROWNIES SIN GLUTEN</h3>
+          <p class="meta">⏱️ 25 min <span class="dot"></span> 👥 6 porciones</p>
+          <div class="tags"><span class="tag">SIN gluten</span><span class="tag"></span></div>
+          <div class="actions">
+            <a class="btn" href="#receta-ajiaco">Ver receta</a>
+        
+          </div>
+        </div>
+      </article>
+
+      <article class="card recipe" aria-labelledby="t4">
+        <div class="thumb"><span><img src="imagenes/ensaladaquinoua.jpg"></span></div>
+        <div class="body">
+          <h3 class="title" id="t4">ENSALADA DE QUINOA Y VEGETALES</h3>
+          <p class="meta">⏱️ 10 min <span class="dot"></span> 👥 4 porciones</p>
+          <div class="tags"><span class="tag">Sin gluten </span></div>
+          <div class="actions">
+            <a class="btn" href="#receta-pollo">Ver receta</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card recipe" aria-labelledby="t5">
+        <div class="thumb"><span><img src="imagenes/pasta-sin-gluten.jpg"></span></div>
+        <div class="body">
+          <h3 class="title" id="t5">PASTA DE ARROZ CON SALSA DE TOMATE Y ALBACA</h3>
+          <p class="meta">⏱️ 10min <span class="dot"></span> 👥 8 porciones</p>
+          <div class="tags"><span class="tag">Sin gluten</span></div>
+          <div class="actions">
+            <a class="btn" href="#receta-brownies">Ver receta</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card recipe" aria-labelledby="t6">
+        <div class="thumb"><span><img src="imagenes/tortilla-papa-de-espinaca (2) (1).jpg"></span></div>
+        <div class="body">
+          <h3 class="title" id="t6"><a>Tortilla de papa con espinacas</a></h3>
+          <p class="meta">⏱️ 5-6 min <span class="dot"></span> 👥 3 porciones</p>
+          <div class="tags"><span class="tag vg">sin gluten</span></div>
+          <div class="actions">
+            <a class="btn" href="#receta-limonada">Ver receta</a>
+            <a class="btn" href="#rapidas">Rápidas</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <div id="rapidas" class="section wrap">
+    <h2>Rápidas (≤ 25 min)</h2>
+    <p class="lead">¿Con prisa? Prueba las <strong>Arepas de Queso</strong> o la <strong>Limonada de Coco</strong>.</p>
+  </div>
+
+  <div id="veggie" class="section wrap">
+    <h2>Veggie</h2>
+    <p class="lead">La <strong>Pasta al Pesto</strong> es vegetariana y llena de sabor.</p>
+  </div>
+
+  <div id="postres" class="section wrap">
+    <h2>Postres</h2>
+    <p class="lead">Cierra con broche de oro: <strong>Brownies Clásicos</strong>.</p>
+  </div>
+
+  <!-- Modales de receta (CSS :target) -->
+  <section id="receta-arepas" class="modal" role="dialog" aria-modal="true" aria-labelledby="arepas-title">
+    <div class="panel">
+      <div class="back">
+        <strong><P>PANCAKES DE AVENA</P></strong>
+        <a class="x" href="#recetas" aria-label="Cerrar">✕</a>
+      </div>
+      <div class="recipe-view">
+        <div class="recipe-hero"><div class="recipe-hero"><img src="imagenes/pancakes.jpg"></div></div>
+        <div class="steps">
+          <h3 id="arepas-title">Ingredientes</h3>
+          <ul class="list">
+            <li>1 taza de avena certificada sin gluten</li>
+            <li>1 huevo</li>
+            <li>1/2 taza de leche (puede ser vegetal)</li>
+            <li>1 plátano maduro</li>
+            <li>1 cdita de polvo para hornear sin gluten</li>
+          </ul>
+          <h3>Pasos</h3>
+          <ol class="list">
+            <li>Tritura el plátano con el huevo.</li>
+            <li>Agrega la avena, la leche y el polvo para hornear. Mezcla bien.</li>
+            <li>Cocina en sartén antiadherente a fuego medio, 2-3 minutos por lado.Sirve con frutas y miel</li>
+          </ol>
+          <div class="chips"><span class="chip">⏱️ 2-3minutos</span><span class="chip">Sin gluten</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="receta-pesto" class="modal" role="dialog" aria-modal="true" aria-labelledby="pesto-title">
+    <div class="panel">
+      <div class="back">
+        <strong>PAN SIN GLUTEN</strong>
+        <a class="x" href="#recetas" aria-label="Cerrar">✕</a>
+      </div>
+      <div class="recipe-view">
+        <div class="recipe-hero"><img src="imagenes/pan.jpg"></div>
+        <div class="steps">
+          <h3 id="pesto-title">Ingredientes</h3>
+          <ul class="list">
+            <li>2 tazas de harina sin gluten (mezcla para pan)</li>
+            <li>1 cda de levadura seca</li>
+            <li>1 cda de azúcar</li>
+            <li>1 cdita de sal</li>
+            <li>1 taza de agua tibia</li>
+            <li>2 cdas de aceite de oliva</li>
+          </ul>
+          <h3>Pasos</h3>
+          <ol class="list">
+            <li>Mezcla agua, azúcar y levadura, deja reposar 10 min.</li>
+            <li>Agrega harina, sal y aceite, mezcla hasta integrar.</li>
+            <li>Vierte en un molde aceitado, deja reposar 30 min.Hornea a 180 por 35  min °C </li>
+          </ol>
+          <div class="chips"><span class="chip">⏱️ 1 Hr 35min</span><span class="chip">👥 6 porciones</span><span class="chip"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="receta-ajiaco" class="modal" role="dialog" aria-modal="true" aria-labelledby="ajiaco-title">
+    <div class="panel">
+      <div class="back">
+        <strong>BROWNIES</strong>
+        <a class="x" href="#recetas" aria-label="Cerrar">✕</a>
+      </div>
+      <div class="recipe-view">
+        <div class="recipe-hero"><img src="imagenes/brownie.jpg" alt=""></div>
+        <div class="steps">
+          <h3 id="ajiaco-title">Ingredientes</h3>
+          <ul class="list">
+            <li>200 g de chocolate oscuro sin gluten</li>
+            <li>100 g de mantequilla</li>
+            <li>3 huevos</li>
+            <li>1 Taza de azucar</li>
+            <li>1/2 taza de harina de almendras</li>
+          </ul>
+          <h3>Pasos</h3>
+          <ol class="list">
+            <li>Derrite el chocolate con la mantequilla.</li>
+            <li>Bate los huevos con el azúcar hasta esponjar.</li>
+            <li>Incorpora el chocolate derretido y la harina de almendras</li>
+            <li>Hornea en molde engrasado a 180 °C por 20-25 min.</li>
+          </ol>
+          <div class="chips"><span class="chip">⏱️ 90 min</span><span class="chip">👥 6 porciones</span><span class="chip">Sopa</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="receta-pollo" class="modal" role="dialog" aria-modal="true" aria-labelledby="pollo-title">
+    <div class="panel">
+      <div class="back">
+        <strong>Ensalada de quinoa y vegetales</strong>
+        <a class="x" href="#recetas" aria-label="Cerrar">✕</a>
+      </div>
+      <div class="recipe-view">
+        <div class="recipe-hero"><div class="recipe-hero"><img src="imagenes/ensaladaquinoua.jpg"></div></div>
+        <div class="steps">
+          <h3 id="pollo-title">Ingredientes</h3>
+          <ul class="list">
+            <li> 1 taza de quinua cocida</li>
+            <li>1 tomate picado </li>
+            <li>1 pepino picado </li>
+            <li>1/2 pimenton</li>
+            <li>jugo de 1 limon</li>
+            <li>Aceite de oliva</li>
+            <li>sal</li>
+            <li>pimienta</li>
+          </ul>
+          <h3>Pasos</h3>
+          <ol class="list">
+            <li>Mezcla la quinoa cocida con los vegetales.</li>
+            <li>Añade limón, aceite de oliva, sal y pimienta al gusto</li>
+            <li>Sirve fría como plato ligero o acompañante.</li>
+          </ol>
+          <div class="chips"><span class="chip">⏱️ 10 min</span><span class="chip">👥 4 porciones</span><span class="chip">Horno</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="receta-brownies" class="modal" role="dialog" aria-modal="true" aria-labelledby="brownies-title">
+    <div class="panel">
+      <div class="back">
+        <strong>PASTA DE ARROZ CON SALSA DE TOMATE Y ALBACA</strong>
+        <a class="x" href="#recetas" aria-label="Cerrar">✕</a>
+      </div>
+      <div class="recipe-view">
+        <div class="recipe-hero"><div class="recipe-hero"><img src="imagenes/pasta-sin-gluten.jpg"></div></div>
+        <div class="steps">
+          <h3 id="brownies-title">Ingredientes</h3>
+          <ul class="list">
+            <li>250 g de pasta de arroz sin gluten</li>
+            <li>2 tazas de salsa de tomate natural
+</li>
+            <li>2 dientes de ajo</li>
+            <li>Hojas de albahaca fresca</li>
+            <li>Aceite de oliva, sal y pimienta</li>
+          </ul>
+          <h3>Pasos</h3>
+          <ol class="list">
+            <li>Cocina la pasta según el paquete.</li>
+            <li>En sartén, sofríe el ajo en aceite de oliva, agrega la salsa y la albahaca.</li>
+            <li>Mezcla con la pasta, añade sal y pimienta al gusto.</li>
+          </ol>
+          <div class="chips"><span class="chip">⏱️ 40 min</span><span class="chip">👥 8 porciones</span><span class="chip">Postre</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="receta-limonada" class="modal" role="dialog" aria-modal="true" aria-labelledby="limonada-title">
+    <div class="panel">
+      <div class="back">
+        <strong>Tortilla de papa con espinacas
+</strong>
+        <a class="x" href="#recetas" aria-label="Cerrar">✕</a>
+      </div>
+      <div class="recipe-view">
+        <div class="recipe-hero"><img src="imagenes/tortilla-papa-de-espinaca.jpg" alt=""></div>
+        <div class="steps">
+          <h3 id="limonada-title">Ingredientes</h3>
+          <ul class="list">
+            <li>3 papas medianas</li>
+            <li>4 huevos</li>
+            <li>1 taza de espinaca fresca</li>
+            <li>1/2 cebolla picada (opcional) </li>
+            <li></li>
+          </ul>
+          <h3>Pasos</h3>
+          <ol class="list">
+            <li>Pela y corta las papas en rodajas delgadas</li>
+            <li>Fríelas a fuego medio en aceite hasta que estén blandas (no doradas).</li>
+            <li>En un bowl, bate los huevos con sal y pimienta.</li>
+            <li>Agrega las papas escurridas, la cebolla y la espinaca. Mezcla con cuidado</li>
+            <li>Vierte la mezcla en una sartén limpia con un poco de aceite y cocina a fuego bajo por 5-6 min por lado, volteando con cuidado</li>
+          </ol>
+          <div class="chips"><span class="chip">⏱️ 5-6 min</span><span class="chip">👥 3 porciones</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <div class="foot">
+      <div>© <span id="y">2025</span> Recetas Caseras.</div>
+    </div>
+  </footer>
+</body>
+</html>

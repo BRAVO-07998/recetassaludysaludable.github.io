@@ -1,0 +1,97 @@
+/* === styles.css - estilos separados para el sitio de recetas === */
+:root{
+  --bg: #0f1115;
+  --panel: #151823;
+  --card: #1b2030;
+  --muted: #a6b0c3;
+  --text: #e7ecf6;
+  --brand: #7dd3fc;
+  --accent: #a78bfa;
+  --ring: rgba(125,211,252,.45);
+  --ok: #34d399;
+  --warn: #fbbf24;
+  --shadow: 0 20px 40px rgba(0,0,0,.35);
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+  --space: clamp(14px, 2vw, 22px);
+  --w-wrap: min(1100px, 94vw);
+}
+@media (prefers-color-scheme: light){
+  :root{ --bg:#f6f7fb; --panel:#ffffff; --card:#ffffff; --text:#1c2331; --muted:#6b7280; --shadow:0 12px 30px rgba(0,0,0,.08); --ring: rgba(99,102,241,.25);}  
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Inter,Ubuntu,Arial,sans-serif; color:var(--text); background:radial-gradient(1200px 800px at 10% -10%, rgba(125,211,252,.12), transparent 60%), radial-gradient(1000px 600px at 110% 10%, rgba(167,139,250,.10), transparent 60%), var(--bg);}
+a{color:inherit}
+.wrap{width:var(--w-wrap); margin-inline:auto;}
+.pill{display:inline-flex; align-items:center; gap:.5rem; font-weight:600; font-size:.9rem; padding:.5rem .9rem; border-radius:999px; background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,0)); box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);} 
+
+header{position:sticky; top:0; z-index:50; backdrop-filter:saturate(1.1) blur(10px); background:linear-gradient(180deg, rgba(15,17,21,.9), rgba(15,17,21,.6)); border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:1rem; padding: .9rem var(--space);}  
+.brand{display:flex; align-items:center; gap:.8rem; font-weight:800; letter-spacing:.2px}
+.logo{width:36px; height:36px; border-radius:10px; background: conic-gradient(from 0deg, var(--brand), var(--accent)); box-shadow:0 8px 20px rgba(125,211,252,.25);}
+.nav a{opacity:.9; text-decoration:none}
+.nav .menu{display:flex; gap:.8rem;}
+.menu a{padding:.5rem .8rem; border-radius:10px}
+.menu a:hover{background:rgba(255,255,255,.06)}
+
+.hero{display:grid; grid-template-columns: 1.2fr .8fr; gap: clamp(20px, 4vw, 40px); align-items:center; padding: clamp(24px, 5vw, 54px) var(--space);}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,0)); border:1px solid rgba(255,255,255,.08); border-radius:var(--radius-2xl); padding: clamp(16px, 4vw, 42px); box-shadow: var(--shadow);}
+h1{font-size: clamp(28px, 4.2vw, 48px); margin:0 0 .6rem}
+.lead{font-size: clamp(15px, 1.5vw, 18px); color:var(--muted); max-width: 60ch;}
+.badges{display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1rem}
+.highlight{background:linear-gradient(90deg,var(--brand),var(--accent)); -webkit-background-clip:text; background-clip:text; color:transparent}
+
+.illustration{aspect-ratio:16/12; border-radius:18px; background: radial-gradient(500px 300px at 10% 20%, rgba(125,211,252,.2), transparent 60%), radial-gradient(600px 380px at 90% 40%, rgba(167,139,250,.22), transparent 60%), linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,0)); border:1px solid rgba(255,255,255,.08);}
+.small-cards{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px}
+.small{height:80px; border-radius:14px; background:linear-gradient(180deg, rgba(255,255,255,.06), transparent); border:1px solid rgba(255,255,255,.08)}
+
+/* === Grid de Recetas === */
+.section{padding: 10px var(--space) clamp(28px, 5vw, 60px)}
+.section h2{font-size: clamp(22px, 2.6vw, 30px); margin: 0 0 .8rem}
+.grid{display:grid; grid-template-columns: repeat(12, 1fr); gap: clamp(12px, 2vw, 18px)}
+.card.recipe{grid-column: span 4; min-height: 280px; border-radius: var(--radius-xl); background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,0)); border: 1px solid rgba(255,255,255,.08); overflow:hidden; position:relative; box-shadow: var(--shadow)}
+@media (max-width: 980px){ .card.recipe{grid-column: span 6} .hero{grid-template-columns:1fr}}
+@media (max-width: 640px){ .card.recipe{grid-column: span 12}}
+.thumb{height: 150px; background: linear-gradient(120deg, rgba(125,211,252,.25), rgba(167,139,250,.25)); display:grid; place-items:center}
+.thumb span{font-weight:900; font-size: 42px; letter-spacing:2px; opacity:.9}
+.body{padding: 16px; display:grid; gap:10px}
+.title{font-weight:800; font-size: 1.05rem; line-height:1.2}
+.meta{display:flex; gap:8px; flex-wrap:wrap; color:var(--muted); font-size:.9rem}
+.meta .dot{width:4px; height:4px; background:currentColor; display:inline-block; border-radius:999px; align-self:center}
+.tags{display:flex; gap:6px; flex-wrap:wrap}
+.tag{font-size:.78rem; padding:.25rem .5rem; border-radius:999px; background:rgba(125,211,252,.15); color:#dbeafe; border:1px solid rgba(125,211,252,.25)}
+.tag.vg{background:rgba(52,211,153,.15); color:#ecfdf5; border-color:rgba(52,211,153,.25)}
+.tag.gf{background:rgba(234,179,8,.18); color:#fffbeb; border-color:rgba(234,179,8,.35)}
+
+.actions{display:flex; gap:10px; margin-top:6px}
+.btn{display:inline-block; text-decoration:none; font-weight:700; letter-spacing:.2px; padding:.55rem .9rem; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,0));}
+.btn:hover{box-shadow:0 0 0 4px var(--ring)}
+
+/* === Vista Detalle (CSS-only con :target) === */
+.modal{position: fixed; inset: 0; background: rgba(10,12,16,.72); display:none; z-index: 100; padding: clamp(12px, 3vw, 28px)}
+.modal:target{display:block}
+.modal .panel{background: var(--panel); border-radius: var(--radius-2xl); max-width: 980px; margin: auto; overflow:auto; max-height: calc(100vh - 2*clamp(12px, 3vw, 28px)); box-shadow: var(--shadow); border:1px solid rgba(255,255,255,.08)}
+.recipe-view{display:grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 3vw, 28px); padding: clamp(16px, 3vw, 28px)}
+.recipe-hero{border-radius: 18px; background: linear-gradient(135deg, rgba(125,211,252,.25), rgba(167,139,250,.25)); min-height: 260px; display:grid; place-items:center; font-size: clamp(34px,4.5vw,56px); font-weight:900}
+.steps{display:grid; gap:12px}
+.steps h3{margin:0}
+.chips{display:flex; gap:8px; flex-wrap:wrap}
+.chip{font-size:.84rem; padding:.35rem .6rem; border-radius:999px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12)}
+.list{margin:0; padding-left: 1.1rem}
+.list li{margin:.3rem 0}
+.back{position:sticky; top:0; background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,0)); padding: 12px 16px; border-bottom:1px solid rgba(255,255,255,.08); display:flex; align-items:center; justify-content:space-between}
+.x{font-weight:900; text-decoration:none; border:1px solid rgba(255,255,255,.12); padding:.45rem .75rem; border-radius:12px}
+
+/* === Pie === */
+footer{padding: 30px var(--space) 60px; color:var(--muted)}
+.foot{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; border-top:1px dashed rgba(255,255,255,.12); padding-top:16px}
+
+/* === Accesibilidad y print === */
+:focus-visible{outline:3px solid var(--brand); outline-offset:2px; border-radius:10px}
+@media print{
+  header, .hero, .actions, .modal{display:none !important}
+  .card.recipe{break-inside: avoid}
+  body{background:white; color:black}
+  .card, .panel{box-shadow:none}
+}
